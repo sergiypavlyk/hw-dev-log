@@ -83,7 +83,7 @@ You can create, edit, filter, and delete tasks, then use AI to:
 - Claude returns either:
   - `subtasks` (3-5 concrete next steps), or
   - `clarification` (one question if the task is too vague)
-- UI shows subtasks as a checklist or displays the clarification question.
+- UI shows subtasks as a checklist or displays the clarification question with possibility to answer in the input field for further subtasks return.
 
 ## Storage Choice
 
